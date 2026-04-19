@@ -1,0 +1,51 @@
+{
+    "games":{
+        "room1":{
+            "players":[
+                {
+                    "id":"player1",
+                    "name":"Player One"
+                },
+                {
+                    "id":"player2",
+                    "name":"Player Two"
+                },
+                {
+                    "id":"player3",
+                    "name":"Player Three"
+                },
+                {
+                    "id":"player4",
+                    "name":"Player Four"
+                }
+            ],
+            "bullets":[
+                {
+                    "id":"bullet1",
+                    "position":{
+                        "x":100,
+                        "y":150
+                    },
+                    "direction":{
+                        "x":1,
+                        "y":0
+                    },
+                    "speed":5
+                },
+                {
+                    "id":"bullet2",
+                    "position":{
+                        "x":200,
+                        "y":250
+                    },
+                    "direction":{
+                        "x":0,
+                        "y":1
+                    },
+                    "speed":7
+                }
+            ],
+            "status":"waiting"
+        }
+    }
+}
